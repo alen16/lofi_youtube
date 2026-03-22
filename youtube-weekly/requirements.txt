@@ -1,0 +1,4 @@
+# Python deps for Veo generation
+# Use a venv; do NOT pip-install system-wide on macOS (PEP 668).
+google-genai>=0.7.0
+google-auth>=2.0.0
