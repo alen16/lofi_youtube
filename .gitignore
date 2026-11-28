@@ -1,0 +1,40 @@
+# Generated output
+output/
+
+# Large local media (not versioned)
+resources/music/
+resources/music-unorganized/
+resources/video/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.HEIC
+*.heic
+*.gif
+*.webp
+*.aac
+*.flac
+*.ogg
+*.zip
+*.log
+
+# Secrets, tokens and machine-local state — never commit
+resources/config/client_secret_*.json
+resources/config/youtube_oauth_token.json
+resources/config/*.env
+resources/config/song_history.json
+.env
+*.env
+
+# Tooling
+node_modules/
+__pycache__/
+.DS_Store
+.claude/settings.local.json
+.claude/worktrees/

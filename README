@@ -1,0 +1,21 @@
+Generate a short video:
+
+Step 1 — Trim video to 30 seconds (if your input is longer):
+  cd ~/git/lofi_youtube
+  python3 src/lofi_youtube/make_loop_segment.py \
+    --in /path/to/input_video.mp4 \
+    --out output/short_clip.mp4 \
+    --start 0 --duration 30
+
+  Step 2 — Mux audio onto the clip:
+  python3 src/lofi_youtube/mux_audio_video.py \
+    --video /Users/allenwu/git/lofi_youtube/resources/video/farmer_market/IMG_7384.MOV \
+    --audio /Users/allenwu/git/lofi_youtube/resources/music/Afternoon.mp3  \
+    --out output/2026-04-02/short_final.mp4
+  ▎ Add --no-normalize if your audio is already at -16 LUFS.
+
+  Step 3 — Upload to YouTube Shorts, TikTok, and Instagram Reels:
+  python3 src/lofi_youtube/upload_short.py \
+    --video output/2026-04-02/short_final.mp4 \
+    --title "The grove" \
+    --desc "#Lofi #Chill #Focus"
